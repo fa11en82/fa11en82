@@ -1,4 +1,4 @@
-# Hello, I'm fa11en82! 👋
+# Hi, I'm fa11en82 👋
 
 ![Profile Views](https://komarev.com/ghpvc/?username=fa11en82&color=green)
 
@@ -8,19 +8,30 @@
 - 🌱 Currently learning and exploring new technologies to stay ahead in the tech world.
 - 💡 Love solving problems and contributing to open-source projects.
 
-## 🔧 Technologies & Tools
+## 📦 Projects
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
+| Project | What it does |
+|---|---|
+| [**shelfkeeper**](https://github.com/fa11en82/shelfkeeper) | Kometa-style automation for Audiobookshelf: collections, cover overlays, metadata cleanup and folder organizing, with a web UI. Still in development, so testers are welcome! |
+| [**kometa-base**](https://github.com/fa11en82/kometa-base) | My Kometa config as a ready-to-use template, with custom collections for movies, TV and anime. |
+| [**helpful-scripts**](https://github.com/fa11en82/helpful-scripts) | Small scripts and notes that help when setting up an Ubuntu server. |
+
+## 🔧 Tools I Use
+
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![YAML](https://img.shields.io/badge/-YAML-CB171E?style=flat&logo=yaml&logoColor=white)
+![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
+![Plex](https://img.shields.io/badge/-Plex-EBAF00?style=flat&logo=plex&logoColor=black)
+![Synology](https://img.shields.io/badge/-Synology-B5B5B6?style=flat&logo=synology&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 
 ## 📈 GitHub Stats
 
-![fa11en82's GitHub stats](https://github-readme-stats.vercel.app/api?username=fa11en82&show_icons=true&theme=radical)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fa11en82&theme=radical)
+![GitHub streak](https://streak-stats.demolab.com/?user=fa11en82&theme=radical)
 
 ## 📫 How to Reach Me
 
