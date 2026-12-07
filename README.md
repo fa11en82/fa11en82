@@ -12,9 +12,9 @@
 
 | Project | What it does |
 |---|---|
-| [**shelfkeeper**](https://github.com/fa11en82/shelfkeeper) | Kometa-style automation for Audiobookshelf: collections, cover overlays, metadata cleanup and folder organizing, with a web UI. Still in development, so testers are welcome! |
+| [**shelfkeeper**](https://github.com/fa11en82/shelfkeeper) | Kometa-style automation for Audiobookshelf: collections, cover overlays, metadata cleanup, folder organizing and automatic intake from your download client, with a web UI. Still in development, so testers are welcome! |
 | [**kometa-base**](https://github.com/fa11en82/kometa-base) | My Kometa config as a ready-to-use template, with custom collections for movies, TV and anime. |
-| [**helpful-scripts**](https://github.com/fa11en82/helpful-scripts) | Small scripts and notes that help when setting up an Ubuntu server. |
+| [**helpful-scripts**](https://github.com/fa11en82/helpful-scripts) | Scripts and notes for Ubuntu servers: one-command updates, a fastfetch login screen, Samba sharing, and [server-rebuild](https://github.com/fa11en82/helpful-scripts/tree/main/server-rebuild): snapshot any number of servers and rebuild them step by step, with a health check that suggests improvements. |
 
 ## 🔧 Tools I Use
 
