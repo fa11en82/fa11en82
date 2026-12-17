@@ -17,6 +17,19 @@
 | [**aura-kometa-handoff**](https://github.com/fa11en82/aura-kometa-handoff) | [![release](https://img.shields.io/github/v/release/fa11en82/aura-kometa-handoff?label=&color=blue)](https://github.com/fa11en82/aura-kometa-handoff/releases) | Hands the MediUX artwork you pick in AURA over to Kometa's asset folders, under the names Kometa looks for, so Kometa keeps your choices instead of overwriting them. Handles collections, leftovers from older sets and AURA-made collections, puts title cards on the right episode (with special cases for shows whose numbering differs, like anime split seasons), and fetches the cards AURA skips. Docker image (Docker Hub and GHCR), or a ZIP for Linux, macOS and Windows. |
 | [**helpful-scripts**](https://github.com/fa11en82/helpful-scripts) | [![release](https://img.shields.io/github/v/release/fa11en82/helpful-scripts?label=&color=blue)](https://github.com/fa11en82/helpful-scripts/releases) | Scripts and notes for Ubuntu servers: one-command updates, a fastfetch login screen, Samba sharing, and [server-rebuild](https://github.com/fa11en82/helpful-scripts/tree/main/server-rebuild): snapshot any number of servers and rebuild them step by step, keep their secrets in an encrypted vault and an encrypted archive with a primary and alternate copies, and run a health check that suggests improvements. Every tool has its own manual. |
 
+### 🆕 Recent releases
+
+<!-- releases:start -->
+- `2026-12-16` **[shelfkeeper v1.26.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.26.0)**: Rule groups, like qui's
+- `2026-12-16` **[shelfkeeper v1.25.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.25.0)**: Discord: each notification type can go to its own channel
+- `2026-12-16` **[shelfkeeper v1.24.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.24.1)**: The Dry run switch in the top bar now switches dry run for everything
+- `2026-12-16` **[aura-kometa-handoff v1.7.1](https://github.com/fa11en82/aura-kometa-handoff/releases/tag/v1.7.1)**: `--fix-episodes` leaves protected images alone and holds the run lock
+- `2026-12-16` **[aura-kometa-handoff v1.7.0](https://github.com/fa11en82/aura-kometa-handoff/releases/tag/v1.7.0)**: Title cards on the right episode: episode matching, episodes.txt special cases, and the cards AURA skips
+- `2026-12-16` **[kometa-base v3.0.0](https://github.com/fa11en82/kometa-base/releases/tag/v3.0.0)**: The AURA hand-off moved to its own repo
+- `2026-12-16` **[kometa-base v2.3.0](https://github.com/fa11en82/kometa-base/releases/tag/v2.3.0)**: AURA hand-off 1.1.0 to 1.4.0
+- `2026-12-16` **[shelfkeeper v1.24.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.24.0)**: Your collections
+<!-- releases:end -->
+
 ## 🔧 Tools I Use
 
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
