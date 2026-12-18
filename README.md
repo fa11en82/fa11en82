@@ -20,14 +20,14 @@
 ### 🆕 Recent releases
 
 <!-- releases:start -->
+- `2026-12-18` **[aura-kometa-handoff v1.8.0](https://github.com/fa11en82/aura-kometa-handoff/releases/tag/v1.8.0)**
+- `2026-12-18` **[shelfkeeper v1.26.2](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.26.2)**: Your collections lists universe collections too
+- `2026-12-18` **[shelfkeeper v1.26.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.26.1)**: Series names with a comma stay whole
 - `2026-12-16` **[shelfkeeper v1.26.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.26.0)**: Rule groups, like qui's
 - `2026-12-16` **[shelfkeeper v1.25.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.25.0)**: Discord: each notification type can go to its own channel
 - `2026-12-16` **[shelfkeeper v1.24.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.24.1)**: The Dry run switch in the top bar now switches dry run for everything
 - `2026-12-16` **[aura-kometa-handoff v1.7.1](https://github.com/fa11en82/aura-kometa-handoff/releases/tag/v1.7.1)**: `--fix-episodes` leaves protected images alone and holds the run lock
 - `2026-12-16` **[aura-kometa-handoff v1.7.0](https://github.com/fa11en82/aura-kometa-handoff/releases/tag/v1.7.0)**: Title cards on the right episode: episode matching, episodes.txt special cases, and the cards AURA skips
-- `2026-12-16` **[kometa-base v3.0.0](https://github.com/fa11en82/kometa-base/releases/tag/v3.0.0)**: The AURA hand-off moved to its own repo
-- `2026-12-16` **[kometa-base v2.3.0](https://github.com/fa11en82/kometa-base/releases/tag/v2.3.0)**: AURA hand-off 1.1.0 to 1.4.0
-- `2026-12-16` **[shelfkeeper v1.24.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.24.0)**: Your collections
 <!-- releases:end -->
 
 ## 🔧 Tools I Use
