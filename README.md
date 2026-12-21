@@ -20,6 +20,7 @@
 ### 🆕 Recent releases
 
 <!-- releases:start -->
+- `2026-12-21` **[shelfkeeper v1.29.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.29.0)**: Statistics page
 - `2026-12-21` **[shelfkeeper v1.28.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.28.0)**: A login for the web UI
 - `2026-12-21` **[shelfkeeper v1.27.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.27.0)**: Alerts for files Audiobookshelf can't read
 - `2026-12-18` **[aura-kometa-handoff v1.8.0](https://github.com/fa11en82/aura-kometa-handoff/releases/tag/v1.8.0)**
@@ -27,7 +28,6 @@
 - `2026-12-18` **[shelfkeeper v1.26.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.26.1)**: Series names with a comma stay whole
 - `2026-12-16` **[shelfkeeper v1.26.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.26.0)**: Rule groups, like qui's
 - `2026-12-16` **[shelfkeeper v1.25.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.25.0)**: Discord: each notification type can go to its own channel
-- `2026-12-16` **[shelfkeeper v1.24.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.24.1)**: The Dry run switch in the top bar now switches dry run for everything
 <!-- releases:end -->
 
 ## 🔧 Tools I Use
