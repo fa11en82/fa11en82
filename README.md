@@ -20,10 +20,10 @@
 ### 🆕 Recent releases
 
 <!-- releases:start -->
-- `2026-12-22` **[shelfkeeper v1.33.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.33.1)**: Covers page: the book's title is above its images
-- `2026-12-22` **[shelfkeeper v1.33.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.33.0)**: Pending folder for artwork sources
-- `2026-12-22` **[shelfkeeper v1.32.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.32.1)**: Covers page: current and proposed images line up
-- `2026-12-22` **[shelfkeeper v1.32.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.32.0)**: Compare the cover you have with the proposed one
+- `2026-12-21` **[shelfkeeper v1.33.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.33.1)**: Covers page: the book's title is above its images
+- `2026-12-21` **[shelfkeeper v1.33.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.33.0)**: Pending folder for artwork sources
+- `2026-12-21` **[shelfkeeper v1.32.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.32.1)**: Covers page: current and proposed images line up
+- `2026-12-21` **[shelfkeeper v1.32.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.32.0)**: Compare the cover you have with the proposed one
 - `2026-12-21` **[shelfkeeper v1.31.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.31.0)**: Rename artwork to its book when applied
 - `2026-12-21` **[shelfkeeper v1.30.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.30.0)**: Merge several books at once
 - `2026-12-21` **[shelfkeeper v1.29.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.29.0)**: Statistics page
