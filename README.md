@@ -53,7 +53,7 @@
 
 ## 🌐 Socials
 
-- I don't use social media.
+- Discord: fa11en82
 
 ## 💬 Let's Connect!
 
