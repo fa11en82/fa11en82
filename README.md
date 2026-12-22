@@ -53,7 +53,7 @@
 
 ## 🌐 Socials
 
-- Discord: fa11en82
+- Discord: [fa11en82](https://discord.com/users/495083764758872064)
 
 ## 💬 Let's Connect!
 
