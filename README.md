@@ -20,6 +20,7 @@
 ### 🆕 Recent releases
 
 <!-- releases:start -->
+- `2026-12-22` **[shelfkeeper v1.32.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.32.0)**: Compare the cover you have with the proposed one
 - `2026-12-21` **[shelfkeeper v1.31.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.31.0)**: Rename artwork to its book when applied
 - `2026-12-21` **[shelfkeeper v1.30.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.30.0)**: Merge several books at once
 - `2026-12-21` **[shelfkeeper v1.29.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.29.0)**: Statistics page
@@ -27,7 +28,6 @@
 - `2026-12-21` **[shelfkeeper v1.27.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.27.0)**: Alerts for files Audiobookshelf can't read
 - `2026-12-18` **[aura-kometa-handoff v1.8.0](https://github.com/fa11en82/aura-kometa-handoff/releases/tag/v1.8.0)**
 - `2026-12-18` **[shelfkeeper v1.26.2](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.26.2)**: Your collections lists universe collections too
-- `2026-12-18` **[shelfkeeper v1.26.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.26.1)**: Series names with a comma stay whole
 <!-- releases:end -->
 
 ## 🔧 Tools I Use
