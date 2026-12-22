@@ -1,5 +1,7 @@
 """Rewrites the Recent releases list in README.md from the GitHub releases of the repos below."""
 import json, os, re, urllib.request
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 REPOS = ["shelfkeeper", "aura-kometa-handoff", "kometa-base", "helpful-scripts"]
 OWNER, COUNT = "fa11en82", 8
@@ -35,9 +37,19 @@ def changelog_dates(repo):
     return {m.group(1): m.group(2) for m in re.finditer(r"^##\s+v?([\d.]+)\D[^\n]*?\((\d{4}-\d{2}-\d{2})\)", text, re.M)}
 
 
+def local_day(stamp):
+    """GitHub's UTC timestamp as a date in the owner's time zone (TZ_NAME secret), else UTC."""
+    t = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+    try:
+        t = t.astimezone(ZoneInfo(os.environ.get("TZ_NAME") or "UTC"))
+    except Exception:
+        pass
+    return t.strftime("%Y-%m-%d")
+
+
 def released(r, dates):
     m = re.search(r"Released (\d{4}-\d{2}-\d{2})", r.get("body") or "")
-    return m.group(1) if m else dates.get(r["tag_name"].lstrip("v")) or r["published_at"][:10]
+    return m.group(1) if m else dates.get(r["tag_name"].lstrip("v")) or local_day(r["published_at"])
 
 
 rows = []

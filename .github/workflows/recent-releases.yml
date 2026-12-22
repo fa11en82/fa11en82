@@ -13,6 +13,7 @@ jobs:
       - run: python3 scripts/recent_releases.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TZ_NAME: ${{ secrets.TZ_NAME }}
       - name: Commit if changed
         run: |
           git diff --quiet && exit 0
