@@ -20,6 +20,7 @@
 ### 🆕 Recent releases
 
 <!-- releases:start -->
+- `2026-12-22` **[shelfkeeper v1.33.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.33.1)**: Covers page: the book's title is above its images
 - `2026-12-22` **[shelfkeeper v1.33.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.33.0)**: Pending folder for artwork sources
 - `2026-12-22` **[shelfkeeper v1.32.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.32.1)**: Covers page: current and proposed images line up
 - `2026-12-22` **[shelfkeeper v1.32.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.32.0)**: Compare the cover you have with the proposed one
@@ -27,7 +28,6 @@
 - `2026-12-21` **[shelfkeeper v1.30.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.30.0)**: Merge several books at once
 - `2026-12-21` **[shelfkeeper v1.29.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.29.0)**: Statistics page
 - `2026-12-21` **[shelfkeeper v1.28.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.28.0)**: A login for the web UI
-- `2026-12-21` **[shelfkeeper v1.27.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.27.0)**: Alerts for files Audiobookshelf can't read
 <!-- releases:end -->
 
 ## 🔧 Tools I Use
