@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/f8.png" alt="f8 logo" width="180"></p>
+
 # Hi, I'm fa11en82 👋
 
 ![Profile Views](https://komarev.com/ghpvc/?username=fa11en82&color=green)
