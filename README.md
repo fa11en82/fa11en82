@@ -6,9 +6,12 @@
 
 ## 🚀 About Me
 
-- 🧑‍💻 Passionate software developer with a focus on creating efficient and scalable solutions.
-- 🌱 Currently learning and exploring new technologies to stay ahead in the tech world.
-- 💡 Love solving problems and contributing to open-source projects.
+- 🏠 I run a homelab of small servers (the "f8 network") built around Plex, and I write tools to keep it running itself.
+- 🎬 Most of my projects come from that setup: Kometa configs and artwork, MediUX and AURA tooling, and keeping audiobook and ebook libraries tidy.
+- 🤝 Part of the [MediUX](https://github.com/mediux-team) team on GitHub, where the stable aura-kometa-handoff releases live.
+- 🛠️ I like automating the boring parts: updates, backups, health checks and recovery, so a rebuilt server comes back exactly as it was.
+- 💡 Passion project, currently in development: **F8 Home Automations**, a showcase of the home automations I've built around the homelab (doorbell, power and media alerts, and more).
+- 💬 Questions or ideas about any project? Come say hi in [#repo-chat](https://discord.gg/bEDxMuupYX) on Discord.
 
 ## 📦 Projects
 
