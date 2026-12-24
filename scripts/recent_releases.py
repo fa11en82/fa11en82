@@ -3,7 +3,7 @@ import json, os, re, urllib.request
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-REPOS = ["shelfkeeper", "aura-kometa-handoff", "kometa-base", "helpful-scripts"]
+REPOS = ["shelfkeeper", "mediux-team/aura-kometa-handoff", "kometa-base", "helpful-scripts"]   # owner/repo = stable releases elsewhere
 OWNER, COUNT = "fa11en82", 8
 START, END = "<!-- releases:start -->", "<!-- releases:end -->"
 
@@ -26,11 +26,15 @@ def headline(body):
     return text[:120] + ("…" if len(text) > 120 else "")
 
 
+def full(repo):
+    return repo if "/" in repo else f"{OWNER}/{repo}"
+
+
 def changelog_dates(repo):
     """version -> date from the repo's CHANGELOG.md headings ('## 1.2.3 (2026-12-16)')."""
     try:
         h = {"User-Agent": "profile-releases"}
-        url = f"https://raw.githubusercontent.com/{OWNER}/{repo}/HEAD/CHANGELOG.md"
+        url = f"https://raw.githubusercontent.com/{full(repo)}/HEAD/CHANGELOG.md"
         text = urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=30).read().decode()
     except Exception:
         return {}
@@ -55,10 +59,10 @@ def released(r, dates):
 rows = []
 for repo in REPOS:
     dates = changelog_dates(repo)
-    for r in get(f"https://api.github.com/repos/{OWNER}/{repo}/releases?per_page=10"):
+    for r in get(f"https://api.github.com/repos/{full(repo)}/releases?per_page=10"):
         if r.get("draft") or r.get("prerelease"):
             continue
-        rows.append((released(r, dates), r["published_at"], repo, r["tag_name"], r["html_url"], headline(r.get("body"))))
+        rows.append((released(r, dates), r["published_at"], repo.split("/")[-1], r["tag_name"], r["html_url"], headline(r.get("body"))))
 rows.sort(reverse=True)
 lines = [f"- `{d}` **[{repo} {tag}]({url})**" + (f": {h}" if h else "") for d, _, repo, tag, url, h in rows[:COUNT]]
 readme = open("README.md", encoding="utf-8").read()
