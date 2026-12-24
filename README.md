@@ -69,6 +69,7 @@
 [![AniList](https://img.shields.io/badge/-AniList-02A9FF?style=flat&logo=anilist&logoColor=white)](https://anilist.co/user/fa11en82)
 [![MyAnimeList](https://img.shields.io/badge/-MyAnimeList-2E51A2?style=flat&logo=myanimelist&logoColor=white)](https://myanimelist.net/profile/fa11en82)
 [![Kitsu](https://img.shields.io/badge/-Kitsu-F75239?style=flat&logo=kitsu&logoColor=white)](https://kitsu.app/users/1767550)
+[![SIMKL](https://img.shields.io/badge/-SIMKL-0B0F10?style=flat&logo=simkl&logoColor=white)](https://simkl.com/7844242/)
 [![TMDB](https://img.shields.io/badge/-TMDB-01B4E4?style=flat&logo=themoviedatabase&logoColor=white)](https://www.themoviedb.org/u/fa11en82)
 [![MDBList](https://img.shields.io/badge/-MDBList-1F2937?style=flat)](https://mdblist.com/@fa11en82)
 [![PunchPlay](https://img.shields.io/badge/-PunchPlay-8B5CF6?style=flat)](https://punchplay.tv/u/fa11en82)
