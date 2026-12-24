@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-- 🏠 I run a homelab of small servers built around Plex, and I write tools to keep it running itself.
+- 🏠 I run a homelab of small servers built around home media, and I write tools to keep it running itself.
 - 🎬 Most of my projects come from that setup: Kometa configs and artwork, MediUX and AURA tooling, and keeping audiobook and ebook libraries tidy.
 - 🤝 Part of the [MediUX](https://github.com/mediux-team) team on GitHub, where the stable aura-kometa-handoff releases live.
 - 🛠️ I like automating the boring parts: updates, backups, health checks and recovery, so a rebuilt server comes back exactly as it was.
