@@ -26,6 +26,7 @@
 ### 🆕 Recent releases
 
 <!-- releases:start -->
+- `2026-12-25` **[aura-kometa-handoff v1.8.6](https://github.com/mediux-team/aura-kometa-handoff/releases/tag/v1.8.6)**
 - `2026-12-24` **[aura-kometa-handoff v1.8.4](https://github.com/mediux-team/aura-kometa-handoff/releases/tag/v1.8.4)**
 - `2026-12-24` **[shelfkeeper v1.34.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.34.1)**: Clearer Audiobookshelf errors
 - `2026-12-24` **[helpful-scripts v2.1.1](https://github.com/fa11en82/helpful-scripts/releases/tag/v2.1.1)**: Small fixes found while testing a fresh install
@@ -33,7 +34,6 @@
 - `2026-12-24` **[aura-kometa-handoff v1.8.3](https://github.com/mediux-team/aura-kometa-handoff/releases/tag/v1.8.3)**
 - `2026-12-24` **[aura-kometa-handoff v1.8.2](https://github.com/mediux-team/aura-kometa-handoff/releases/tag/v1.8.2)**
 - `2026-12-22` **[shelfkeeper v1.34.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.34.0)**: Merge watch list
-- `2026-12-21` **[shelfkeeper v1.33.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.33.1)**: Covers page: the book's title is above its images
 <!-- releases:end -->
 
 ## 🔧 Tools I Use
