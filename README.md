@@ -26,14 +26,14 @@
 ### 🆕 Recent releases
 
 <!-- releases:start -->
+- `2026-12-28` **[shelfkeeper v1.39.2](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.39.2)**: Everything since 1.34.1
+- `2026-12-27` **[aura-kometa-handoff v1.8.8](https://github.com/mediux-team/aura-kometa-handoff/releases/tag/v1.8.8)**
 - `2026-12-25` **[aura-kometa-handoff v1.8.6](https://github.com/mediux-team/aura-kometa-handoff/releases/tag/v1.8.6)**
 - `2026-12-24` **[aura-kometa-handoff v1.8.4](https://github.com/mediux-team/aura-kometa-handoff/releases/tag/v1.8.4)**
 - `2026-12-24` **[shelfkeeper v1.34.1](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.34.1)**: Clearer Audiobookshelf errors
 - `2026-12-24` **[helpful-scripts v2.1.1](https://github.com/fa11en82/helpful-scripts/releases/tag/v2.1.1)**: Small fixes found while testing a fresh install
 - `2026-12-24` **[kometa-base v4.0.0](https://github.com/fa11en82/kometa-base/releases/tag/v4.0.0)**: Studio collections and the standard franchise playlists now come from the main collection files and Kometa's own default…
 - `2026-12-24` **[aura-kometa-handoff v1.8.3](https://github.com/mediux-team/aura-kometa-handoff/releases/tag/v1.8.3)**
-- `2026-12-24` **[aura-kometa-handoff v1.8.2](https://github.com/mediux-team/aura-kometa-handoff/releases/tag/v1.8.2)**
-- `2026-12-22` **[shelfkeeper v1.34.0](https://github.com/fa11en82/shelfkeeper/releases/tag/v1.34.0)**: Merge watch list
 <!-- releases:end -->
 
 ## 🔧 Tools I Use
