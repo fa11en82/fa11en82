@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/f8.png" alt="f8 logo" width="180"></p>
+<p align="center"><img src="assets/f8.png" alt="fa11en82 logo" width="240"></p>
 
 # Hi, I'm fa11en82 👋
 
